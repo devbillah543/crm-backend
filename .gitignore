@@ -1,8 +1,5 @@
 node_modules
 dist
-.env
-.env.production
-.env.test
 coverage
 npm-debug.log*
 storage/
@@ -12,3 +9,4 @@ test/**/*.js
 test/**/*.js.map
 test/**/*.d.ts
 .github/
+config.bat
